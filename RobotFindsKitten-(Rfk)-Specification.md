@@ -1,32 +1,38 @@
-# RobotFindsKitten (Rfk) Specification
-The smallest feline is a masterpiece.
+## [Greed Specification (byui-cse.github.io)](https://byui-cse.github.io/cse210-course-competency/inheritance/materials/greed-specification.html)
 
-- Leonardo da Vinci -
-Overview
-Rfk is a game in which the player seeks to find the kitten among many artifacts. That's it!
+## **Overview**
 
-Rules
-Rfk is played according to the following rules.
+Greed is a game in which the player seeks to gather as many falling gems as possible. The game continues as long as the player wants more!
 
-Several artifacts are randomly positioned on the screen.
-Each artifact has a randomly chosen symbol and message.
-The player moves the robot (#) around the screen.
-When the robot touches an artifact, the message is displayed.
-If the robot touches the kitten, "You found kitten!" is displayed.
-There is no winning, losing or game over. This is the zen of rfk.
-Interface
+## **Rules**
 
+Greed is played according to the following rules.
 
-Requirements
-The program must also meet the following requirements.
+- Gems (*) and rocks (o) randomly appear and fall from the top of the screen.
+- The player (#) can move left or right along the bottom of the screen.
+- If the player touches a gem they earn a point.
+- If the player touches a rock they lose a point.
+- Gems and rocks are removed when the player touches them.
+- The game continues until the player closes the window.
 
-The program must include a README file.
-The program must include class and method comments.
-The program must have at least eight classes.
-The program must remain true to game play described in the overview.
-Have Some Fun
-Have some fun by enhancing the game any way you like. A few ideas are as follows.
+### **Interface**
 
-Enhanced input validation.
-Enhanced game play and game over messages.
-Enhanced game display, e.g. artifacts
+![https://byui-cse.github.io/cse210-course-competency/resources/images/greed-screenshot.png](https://byui-cse.github.io/cse210-course-competency/resources/images/greed-screenshot.png)
+
+### **Requirements & Have Some Fun**
+
+Your program must also meet the following requirements.
+
+- The program must have a README file.
+- The program must have at least eight classes.
+- Each module, class and method must have a corresponding comment.
+- The game must remain generally true to the order of play described earlier.
+
+## **Have Some Fun**
+
+Make the game your own by enhancing it any way you like. Here are a few ideas.
+
+- Enhanced gems and rocks (multiple kinds, different points).
+- Enhanced player movement (up and down in a limited range)
+- Enhanced game play and game over messages.
+- Enhanced gem, rock and player representation (colors or better symbols)
